@@ -1,0 +1,49 @@
+# Ignore Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# VSCode settings
+.vscode/
+.settings/
+
+# macOS & Windows system files
+.DS_Store
+Thumbs.db
+
+# Logs & cache
+logs/
+*.log
+*.out
+cache/
+*.pkl
+*.pickle
+
+# Large datasets
+data/
+datasets/
+*.csv
+*.zip
+*.tar
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# Temp files
+*.tmp
+*.bak
